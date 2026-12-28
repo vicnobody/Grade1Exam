@@ -1,0 +1,20 @@
+# Build artifacts & derived data
+.DerivedDataDevice/
+.DerivedDataSim/
+.build/
+.swiftpm/
+build/
+DerivedData/
+
+# Xcode user state
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
